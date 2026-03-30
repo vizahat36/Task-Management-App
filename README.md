@@ -1,4 +1,4 @@
-# Task Management App (Track A - Full Stack)
+# Track A - Full Stack
 
 ## Tech Stack
 Frontend: Flutter (Dart)  
@@ -69,7 +69,7 @@ Track A - Full Stack Builder
 
 ---
 
-# Task 11 - 1-Min Demo Video Script
+# 1-Min Demo Video Script
 
 ## Say this flow
 
@@ -95,7 +95,7 @@ Ending (10 sec):
 
 ---
 
-# Task 12 - GitHub (Critical)
+# GitHub (Critical)
 
 ## Expected Repo Structure
 
