@@ -1,0 +1,6 @@
+backend/__pycache__/
+backend/tasks.db
+*.pyc
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
